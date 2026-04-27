@@ -1,0 +1,485 @@
+* {
+    padding: 0;
+    margin: 0;
+
+}
+
+
+header {
+
+    background-color: #1F1F1F;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    width: 100%;
+    padding: 15px 20px;
+    box-sizing: border-box;
+
+}
+
+
+header h2 {
+
+    color: white;
+    font-family: 'Poppins', sans-serif;
+
+}
+
+.navbar ul {
+
+    display: flex;
+    gap: 15px;
+    list-style: none;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    font-family: 'poppins', sans-serif;
+    color: white;
+    padding: 15px 20px;
+
+}
+
+.navbar li a {
+
+    color: white;
+    text-decoration: none;
+
+}
+
+
+.hero {
+
+    background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url(https://images.pexels.com/photos/30911662/pexels-photo-30911662.jpeg);
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: left;
+    position: relative;
+
+}
+
+
+
+.contendio {
+
+    position: absolute;
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    font-size: 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: left;
+    width: 400px auto;
+
+    left: 15%;
+
+
+
+
+}
+
+.contendio h1 {
+
+    color: #f5c542;
+
+}
+
+.formulario {
+    right: 30px;
+    margin: 20px;
+    width: 400px;
+    display: flex;
+
+
+}
+
+.btn {
+
+    width: 300px;
+
+}
+
+.bton {
+
+
+    padding: 20px 50px;
+    border: 1px solid white;
+    color: white;
+    background-color: transparent;
+    font-weight: bolder;
+
+
+}
+
+
+.bton:hover {
+
+    background-color: white;
+    color: #1F1F1F;
+    border: none;
+
+}
+
+.contendio h1,
+p {
+
+    text-align: justify;
+
+}
+
+
+.contendio h1 {
+    letter-spacing: 0;
+
+}
+
+.contendio p {
+
+    font-weight: 100;
+    font-size: 20px;
+
+}
+
+.tarjet {
+    border: none;
+    width: 400px;
+    display: flex;
+    flex-direction: row;
+    position: relative;
+    overflow: hidden;
+
+}
+
+.tarjetas {
+
+    display: flex;
+    gap: 80px;
+    overflow: hidden;
+
+}
+
+.servicios {
+
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 50px;
+    margin-bottom: 40px;
+
+}
+
+.servicios h2 {
+
+    margin-bottom: 50px;
+    text-align: center;
+    font-family: 'Poppins', sans-serif;
+
+}
+
+
+.tarjet {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    /* más pequeño o elimínalo */
+}
+
+
+.contenido {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+
+}
+
+.tarjet {
+
+    transition: 0.3s ease-in-out;
+
+
+}
+
+
+
+.tarjet p {
+
+    text-align: justify;
+    font-family: 'roboto';
+    font-size: 1rem;
+    padding: 10px;
+
+}
+
+.tarjet img {
+    width: 100%;
+}
+
+.contenido h3 {
+
+    font-size: 1.0rem;
+    font-family: 'Poppins', sans-serif;
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background-color: #1F1F1F;
+    color: white;
+    padding: 5px 12px;
+    border-top-left-radius: 10px;
+}
+
+
+
+.tarjet h3:hover {
+
+    background-color: white;
+    color: black;
+
+
+
+
+}
+
+.contenido {
+    position: absolute;
+    top: 0%;
+    left: 0%;
+    width: 100%;
+    height: 100%;
+    background: rgb(0, 0, 0, 0.7);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity 0.3s ease-in-out;
+
+}
+
+.tarjet:hover .contenido {
+    opacity: 1;
+}
+
+
+.cortes-galeria {
+    margin-bottom: 20vh;
+    background-color: #1F1F1F;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.cortes-galeria .galeria-cortes {
+
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr) auto;
+    gap: 20px;
+    padding: 100px;
+
+
+
+}
+
+
+.cortes-galeria h2 {
+    margin: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+}
+
+.galeria-cortes img {
+
+    width: 400px;
+    height: 400px;
+
+}
+
+.galeria-cortes img:hover {
+
+    box-shadow: 0px 0px 13px hsl(0, 0%, 100%);
+
+}
+
+.formulario-seccion {
+
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    gap: 50%;
+
+
+}
+
+.formulario-seccion h2 {
+
+    font-size: 3.3rem;
+    font-family: sans-serif;
+    background-color: #1F1F1F;
+    width: 200px;
+    height: 200px;
+    text-align: center;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    box-shadow: 2px 3px 4px rgb(0, 0, 0, 0.7);
+}
+
+form {
+
+    display: flex;
+    gap: 50px;
+    flex-direction: column;
+    width: 100%;
+    background: #1F1F1F;
+    color: white;
+    border: none;
+    box-shadow: 0px 2px 3px rgb(0, 0, 0, 0.7);
+    padding: 100px;
+
+}
+
+
+
+
+
+form label {
+
+    font-size: 20px;
+    display: flex;
+    gap: 20px;
+    justify-content: left;
+    font-family: 'Poppins', sans-serif;
+    flex-direction: column;
+
+}
+
+
+form input {
+
+    width: 430px;
+    height: 20px;
+    border: none;
+    padding: 10px;
+    border-radius: 20px;
+
+}
+
+form h3 {
+    text-align: center;
+    font-size: 40px;
+    font-family: sans-serif;
+
+}
+
+.buttonform {
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}
+
+
+.buttonform button {
+
+    padding: 20px 40px;
+    border-radius: 10px;
+    border: none;
+    font-weight: 800;
+    box-shadow: 0px 3px 5px 2px rgb(0, 0, 0, 0.7);
+    cursor: pointer;
+    background-color: white;
+    transition: 0.5s ease-in-out
+}
+
+.buttonform button:hover {
+
+    background-color: black;
+    color: white
+}
+
+.servicio {
+
+    width: 300px;
+    border: none;
+    border-radius: 10px;
+    padding: 20px;
+
+
+}
+
+.bton-login {
+
+    padding: 10px 40px;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    background-color: #f5c542;
+    font-family: sans-serif;
+    font-weight: bold;
+
+}
+
+.pie-pagina {
+    background-color: #1F1F1F;
+    color: #fff;
+    padding: 40px 20px;
+    font-family: Arial, sans-serif;
+}
+
+.contenidos {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.contenidos div {
+    margin: 15px;
+}
+
+h3 {
+    margin-bottom: 10px;
+    color: #f5c542;
+    /* dorado estilo barbería */
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+ul li {
+    margin: 5px 0;
+}
+
+a {
+    color: #ccc;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+a:hover {
+    color: #f5c542;
+}
+
+.copy {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 14px;
+    color: #aaa;
+}
